@@ -50,7 +50,7 @@ Two invariants the policy enforces:
 
 ### 2b. The prompt record
 
-The id is content-addressed: id = sha256(template)[:12]. But the record also carries a human-readable name (`support_answer_v14`) that the runbook and flag registry index on. Both are first-class; both are checked on add.
+The id is content-addressed: `id = sha256(template)[:12]`. But the record also carries a human-readable name (`support_answer_v14`) that the runbook and flag registry index on. Both are first-class; both are checked on add.
 
 ```python
 # prompts/version.py — the prompt record and its invariants.
